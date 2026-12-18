@@ -1,0 +1,67 @@
+test_authentication (test_accounts.AccountCases.test_authentication) ... ok
+test_exchange_permissions (test_accounts.AccountCases.test_exchange_permissions) ... ok
+test_below_amount (test_business.SaleCalculation.test_below_amount)
+B03. Количество достигнуто, стоимость ниже порога. ... ok
+test_below_quantity (test_business.SaleCalculation.test_below_quantity)
+B04. Стоимость достигнута, количество ниже порога. ... ok
+test_best_rate (test_business.SaleCalculation.test_best_rate)
+B05. Из двух подходящих скидок выбирается наибольшая. ... ok
+test_quantity (test_business.SaleCalculation.test_quantity)
+B07. Некорректное количество отклоняется. ... ok
+test_reference (test_business.SaleCalculation.test_reference)
+B01. Две строки оптовой сделки S01. ... ok
+test_round_half (test_business.SaleCalculation.test_round_half)
+B06. Скидка в половину копейки округляется вверх. ... ok
+test_threshold (test_business.SaleCalculation.test_threshold)
+B02. Оба порога скидки достигнуты точно. ... ok
+test_bad_price (test_exchange.ExchangeCases.test_bad_price)
+E04. Некорректная вторая запись CSV отклоняет весь импорт. ... ok
+test_csv_quotes (test_exchange.ExchangeCases.test_csv_quotes)
+E03. Кавычки и точка с запятой в названии проходят цикл CSV. ... ok
+test_invalid_total (test_exchange.ExchangeCases.test_invalid_total)
+E05. Расхождение в одну копейку отклоняется до замены базы. ... ok
+test_json (test_exchange.ExchangeCases.test_json)
+E01. Полный цикл JSON сохраняет справочники и сделки. ... ok
+test_merge (test_exchange.ExchangeCases.test_merge)
+E02. Добавление, обновление и повторный импорт CSV по коду. ... ok
+test_txt (test_exchange.ExchangeCases.test_txt)
+E06. TXT содержит итог по трём документам. ... ok
+QStandardPaths: wrong permissions on runtime directory /home/agent/.local/run, 0755 instead of 0700
+test_all_roles (test_gui.InterfaceCases.test_all_roles) ... ok
+test_empty (test_gui.InterfaceCases.test_empty)
+G02. Пустую продажу нельзя провести. ... ok
+test_roles (test_gui.InterfaceCases.test_roles)
+G01. Повторный вход в рабочее место меняет доступные разделы. ... ok
+test_sale (test_gui.InterfaceCases.test_sale)
+G03. Продажа проходит из формы в журнал и в базу. ... ok
+test_all (test_search.SearchCases.test_all)
+A01. Полный оборот без повторного учёта строк. ... ok
+test_and (test_search.SearchCases.test_and)
+A02. Покупатель и нижняя граница суммы. ... ok
+test_empty (test_search.SearchCases.test_empty)
+A06. Дата за пределами контрольного периода. ... ok
+test_invalid_date (test_search.SearchCases.test_invalid_date)
+A07. Невозможная календарная дата отклоняется. ... ok
+test_or (test_search.SearchCases.test_or)
+A03. Объединение выборок по номеру и стоимости. ... ok
+test_rank (test_search.SearchCases.test_rank)
+A05. Ранжирование текстового запроса. ... ok
+test_same_line (test_search.SearchCases.test_same_line)
+A04. Два критерия должны выполняться для одной строки. ... ok
+test_duplicate (test_store.Persistence.test_duplicate)
+D06. Повторное проведение с тем же номером отклоняется. ... ok
+test_history (test_store.Persistence.test_history)
+D03. Новая цена справочника сохраняется отдельно от цены сделки. ... ok
+test_no_overwrite (test_store.Persistence.test_no_overwrite)
+D02. Повторное создание базы сохраняет существующий файл. ... ok
+test_seed (test_store.Persistence.test_seed)
+D01. Восстановление всех данных при открытии базы. ... ok
+test_transaction_rollback (test_store.Persistence.test_transaction_rollback)
+D04. Отказ записи второй позиции откатывает весь документ. ... ok
+test_write_conflict (test_store.Persistence.test_write_conflict)
+D05. Устаревшая копия не перезаписывает новую цену. ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 5.945s
+
+OK

@@ -1,0 +1,107 @@
+{
+  "products": [
+    {
+      "name": "Бумага А4",
+      "info": "Пачка, 500 листов",
+      "wholesale": 30000,
+      "retail": 35000,
+      "id": "T01"
+    },
+    {
+      "name": "Папка-регистратор",
+      "info": "Формат А4",
+      "wholesale": 20000,
+      "retail": 24000,
+      "id": "T02"
+    }
+  ],
+  "buyers": [
+    {
+      "name": "ООО «Вектор»",
+      "address": "г. Красноярск, ул. Мира, 10",
+      "phone": "+7 000 000-00-01",
+      "contact": "Анна Белова",
+      "id": "K01"
+    },
+    {
+      "name": "ООО «Орбита»",
+      "address": "г. Красноярск, ул. Мира, 10",
+      "phone": "+7 000 000-00-01",
+      "contact": "Иван Котов",
+      "id": "K02"
+    }
+  ],
+  "rules": [
+    {
+      "min_qty": 10,
+      "min_total": 300000,
+      "percent": 5,
+      "id": "R01"
+    }
+  ],
+  "sales": [
+    {
+      "items": [
+        {
+          "product_id": "T01",
+          "name": "Бумага А4",
+          "qty": 8,
+          "price": 30000
+        },
+        {
+          "product_id": "T02",
+          "name": "Папка-регистратор",
+          "qty": 4,
+          "price": 20000
+        }
+      ],
+      "rate": 5,
+      "subtotal": 320000,
+      "discount": 16000,
+      "total": 304000,
+      "id": "S01",
+      "buyer_id": "K01",
+      "buyer_name": "ООО «Вектор»",
+      "date": "2026-10-22",
+      "price_type": "wholesale"
+    },
+    {
+      "items": [
+        {
+          "product_id": "T01",
+          "name": "Бумага А4",
+          "qty": 2,
+          "price": 35000
+        }
+      ],
+      "rate": 0,
+      "subtotal": 70000,
+      "discount": 0,
+      "total": 70000,
+      "id": "S02",
+      "date": "2026-10-23",
+      "buyer_id": "K02",
+      "buyer_name": "ООО «Орбита»",
+      "price_type": "retail"
+    },
+    {
+      "items": [
+        {
+          "product_id": "T02",
+          "name": "Папка-регистратор",
+          "qty": 15,
+          "price": 20000
+        }
+      ],
+      "rate": 5,
+      "subtotal": 300000,
+      "discount": 15000,
+      "total": 285000,
+      "id": "S03",
+      "date": "2026-10-24",
+      "buyer_id": "K01",
+      "buyer_name": "ООО «Вектор»",
+      "price_type": "wholesale"
+    }
+  ]
+}
